@@ -1,0 +1,27 @@
+body {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+}
+
+#main {
+    background-color: black;
+    height: 500px;
+    width: 1000px;
+    display: grid;
+    grid-template-columns: repeat(100, 10px); /* 100 columns of 10px = 1000px */
+    grid-template-rows: repeat(50, 10px);    /* 50 rows of 10px = 500px */
+    
+}
+
+.live-pixel {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;    
+}
